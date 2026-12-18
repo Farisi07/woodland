@@ -277,7 +277,7 @@ def home(c):
 </section>
 {why_band(c)}
 <section class="block"><div class="wrap">{shead(p('A Glimpse of Our Work','ഞങ്ങളുടെ ജോലികളിൽ നിന്ന്'), p('SAWMILL · TIMBER · FURNITURE','സാമിൽ · തടി · ഫർണിച്ചർ'))}
-  <div class="ggrid">{gal_html}</div><p class="note">{c.t(UI['sample_note'])} <a class="link" href="{c.href('gallery')}">{p('View gallery','ഗാലറി കാണുക')} {ic('arrow')}</a></p></div></section>
+  <div class="ggrid">{gal_html}</div><p class="note"><a class="link" href="{c.href('gallery')}">{p('View gallery','ഗാലറി കാണുക')} {ic('arrow')}</a></p></div></section>
 <section class="pg-teaser"><div class="wrap">
   <div><small>{p('WOOD PRICE GUIDE','തടി വില ഗൈഡ്')}</small><h2 class="serif">{p("Need today's timber price?","ഇന്നത്തെ തടി വില അറിയണോ?")}</h2>
   <p>{p('Learn how timber is measured in cubic feet (CFT), use our calculator, and ask for a current quote.','തടി ക്യൂബിക് അടിയിൽ (CFT) അളക്കുന്നത് മനസ്സിലാക്കൂ, കാൽക്കുലേറ്റർ ഉപയോഗിക്കൂ, ഇന്നത്തെ വില ചോദിക്കൂ.')}</p></div>
@@ -307,7 +307,6 @@ def about(c):
     <h2 class="serif">{p(YEARS + ' years of working with wood', YEARS + ' വർഷമായി തടിയോടൊപ്പം')}</h2>
     <p>{p('Woodland Sawmills &amp; Furniture was established in 1982 at Mudapuram, Chirayinkeezhu in Thiruvananthapuram district. For more than four decades, customers have come to us for timber, for timber cut to size, and for solid wood furniture for their homes.','1982-ൽ തിരുവനന്തപുരം ജില്ലയിലെ ചിറയിൻകീഴ് മുടപുരത്താണ് വുഡ്‌ലാൻഡ് സാമിൽ &amp; ഫർണിച്ചർ ആരംഭിച്ചത്. നാല് പതിറ്റാണ്ടിലേറെയായി തടിക്കും, അളവിൽ മുറിച്ച തടിക്കും, വീട്ടിലേക്കുള്ള മരം ഫർണിച്ചറിനും ആളുകൾ ഞങ്ങളെ തേടിയെത്തുന്നു.')}</p>
     <p>{p('We keep things simple: tell us what you need, and we will tell you honestly what is in stock, what it will cost, and how we can deliver it anywhere in Thiruvananthapuram district.','നിങ്ങൾക്ക് എന്താണ് വേണ്ടതെന്ന് പറയൂ; സ്റ്റോക്കിൽ എന്തുണ്ട്, എത്ര ചിലവാകും, ജില്ലയിൽ എവിടെയും എങ്ങനെ എത്തിക്കാം എന്നെല്ലാം സത്യസന്ധമായി പറഞ്ഞുതരും.')}</p>
-    <p class="todo">{p('Owner to supply: founder story, milestones and real photos of the premises and team.','ഉടമ നൽകേണ്ടത്: സ്ഥാപകന്റെ കഥ, പ്രധാന നാഴികക്കല്ലുകൾ, സ്ഥാപനത്തിന്റെയും ടീമിന്റെയും യഥാർത്ഥ ഫോട്ടോകൾ.')}</p>
   </div>
   <div class="facts">
     <div><strong class="serif">1982</strong><span>{p('Established','സ്ഥാപിതം')}</span></div>
@@ -381,7 +380,6 @@ def furniture(c):
 <div class="fnav">{''.join(f'<a href="#{k}">{c.t(nm)}</a>' for k, _, nm, *_ in FURN)}</div>
 {rows}
 <div class="refbox">{ic('camera')}<div><h3 class="serif">{p('Have a design in mind?','മനസ്സിൽ ഒരു ഡിസൈൻ ഉണ്ടോ?')}</h3><p>{p('Send a reference photo with your size requirements. We will confirm whether it can be supplied.','അളവുകൾ സഹിതം ഒരു റഫറൻസ് ഫോട്ടോ അയയ്ക്കൂ. ലഭ്യമാക്കാനാകുമോ എന്ന് ഉറപ്പിച്ചു പറയും.')}</p></div><a class="btn btn-gold" href="{c.wa(p('Hello Woodland, I have a furniture design in mind. I will send a reference photo.','ഹലോ വുഡ്‌ലാൻഡ്, എനിക്ക് ഒരു ഫർണിച്ചർ ഡിസൈൻ ഉണ്ട്. റഫറൻസ് ഫോട്ടോ അയയ്ക്കാം.'))}" target="_blank" rel="noopener">{ic('wa')} {p('Send photo','ഫോട്ടോ അയയ്ക്കൂ')}</a></div>
-<p class="note">{c.t(UI['sample_note'])}</p>
 </div></section>
 {areas_strip(c)}
 {faq_block(c)}
@@ -405,7 +403,7 @@ def price_guide(c):
   <h2 class="serif">{p("Why we don't publish a fixed price list","എന്തുകൊണ്ട് നിശ്ചിത വിലപ്പട്ടിക ഇല്ല")}</h2>
   <p>{p('Timber prices in Kerala change with species, size, quality and supply, sometimes week to week. A price you find online without a date can be out of date. The reliable way to know today’s rate for teak, anjili or mahogany is to ask with your sizes and quantity.','കേരളത്തിൽ തടി വില ഇനം, അളവ്, ഗുണമേന്മ, ലഭ്യത എന്നിവ അനുസരിച്ച് ചിലപ്പോൾ ആഴ്ചതോറും മാറും. തീയതിയില്ലാതെ ഓൺലൈനിൽ കാണുന്ന വില പഴയതാകാം. തേക്ക്, ആഞ്ഞിലി, മഹാഗണി എന്നിവയുടെ ഇന്നത്തെ വില അറിയാൻ അളവും എണ്ണവും സഹിതം ചോദിക്കുന്നതാണ് ഉറപ്പുള്ള വഴി.')}</p>
   <a class="btn btn-gold" href="{c.wa(p("Hello Woodland, please share today's timber price. Species: , Sizes: , Quantity: ","ഹലോ വുഡ്‌ലാൻഡ്, ഇന്നത്തെ തടി വില അറിയിക്കാമോ? ഇനം: , അളവുകൾ: , എണ്ണം: "))}" target="_blank" rel="noopener">{ic('wa')} {p("Ask for today's price","ഇന്നത്തെ വില ചോദിക്കൂ")}</a></div>
-  <div class="pricebox"><small>{p('PRICE LIST','വിലപ്പട്ടിക')}</small><p class="serif">{p('Current rates are shared on request, dated and confirmed by Woodland.','ഇപ്പോഴത്തെ വില ആവശ്യപ്പെടുമ്പോൾ, തീയതി സഹിതം വുഡ്‌ലാൻഡ് ഉറപ്പിച്ചു നൽകും.')}</p><span>{p('Owner can add a dated rate table here later.','തീയതിയുള്ള വിലപ്പട്ടിക പിന്നീട് ഇവിടെ ചേർക്കാം.')}</span></div>
+  <div class="pricebox"><small>{p('PRICE LIST','വിലപ്പട്ടിക')}</small><p class="serif">{p('Current rates are shared on request, dated and confirmed by Woodland.','ഇപ്പോഴത്തെ വില ആവശ്യപ്പെടുമ്പോൾ, തീയതി സഹിതം വുഡ്‌ലാൻഡ് ഉറപ്പിച്ചു നൽകും.')}</p></div>
 </div></section>
 <section class="block alt"><div class="wrap">{shead(p('What affects the price','വിലയെ ബാധിക്കുന്നവ'), p('6 FACTORS','6 കാര്യങ്ങൾ'))}<div class="fgrid3">{fc}</div></div></section>
 <section class="block" id="calculator"><div class="wrap split calc-wrap">
@@ -448,18 +446,16 @@ GALLERY = [("sawmill-yard.jpg", "sawmill", L("Logs and sawn timber in a sawmill 
 def gallery(c):
     p = c.t
     cats = [("all", p("All", "എല്ലാം")), ("sawmill", p("Sawmill", "സാമിൽ")), ("timber", p("Timber", "തടി")),
-            ("furniture", p("Furniture", "ഫർണിച്ചർ")), ("premises", p("Premises", "സ്ഥാപനം"))]
+            ("furniture", p("Furniture", "ഫർണിച്ചർ"))]
     btns = "".join(f'<button type="button" data-f="{k}"{" class=\"on\" aria-pressed=\"true\"" if k=="all" else " aria-pressed=\"false\""}>{n}</button>' for k, n in cats)
-    items = "".join(f'<figure class="gi" data-c="{cat}"><button type="button" data-full="{c.a(i)}" aria-label="{c.t(a)}"><img src="{c.a(i)}" alt="{c.t(a)}" loading="lazy"></button><figcaption>{c.t(a)}<span class="tag">{p("Sample","സാമ്പിൾ")}</span></figcaption></figure>' for i, cat, a in GALLERY)
+    items = "".join(f'<figure class="gi" data-c="{cat}"><button type="button" data-full="{c.a(i)}" aria-label="{c.t(a)}"><img src="{c.a(i)}" alt="{c.t(a)}" loading="lazy"></button><figcaption>{c.t(a)}</figcaption></figure>' for i, cat, a in GALLERY)
     return f"""<main id="main">
 {page_hero(c, p('Gallery','ഗാലറി'), p('Timber, sawmill work and furniture.','തടി, സാമിൽ ജോലികൾ, ഫർണിച്ചർ.'), 'sawmill-yard.jpg', '50% 45%')}
 <section class="block"><div class="wrap">
   <div class="filters" role="group" aria-label="{p('Filter photos','ചിത്രങ്ങൾ തിരഞ്ഞെടുക്കുക')}">{btns}</div>
   <div class="gal" id="gal">{items}
-    <div class="gempty" data-c="premises">{ic('camera')}<h3 class="serif">{p('Premises photos coming soon','സ്ഥാപനത്തിന്റെ ചിത്രങ്ങൾ ഉടൻ')}</h3><p>{p('Real photos of the Woodland yard and showroom will be added here.','വുഡ്‌ലാൻഡ് യാർഡിന്റെയും ഷോറൂമിന്റെയും യഥാർത്ഥ ചിത്രങ്ങൾ ഇവിടെ ചേർക്കും.')}</p></div>
   </div>
-  <p class="note">{c.t(UI['sample_note'])}</p>
-</div></section>
+  </div></section>
 <dialog class="lightbox" id="lb"><button type="button" class="lb-x" aria-label="{p('Close','അടയ്ക്കുക')}">×</button><img alt=""><p></p></dialog>
 {faq_block(c)}
 {cta(c)}

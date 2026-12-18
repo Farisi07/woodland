@@ -128,7 +128,7 @@
 .gi img{width:100%;height:auto;transition:transform .4s}
 .gi button:hover img{transform:scale(1.03)}
 .gi figcaption{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;font-size:14px;font-weight:500}
-.gi .tag{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--wood);background:#f6ecdc;padding:3px 8px;border-radius:3px}
+.gi .tag{display:none}
 .gi.hide,.gempty.hide{display:none}
 .gempty{break-inside:avoid;border:2px dashed #d3c1a4;border-radius:8px;padding:40px 24px;text-align:center;color:var(--muted)}
 .gempty svg{width:40px;height:40px;color:var(--gold);margin:0 auto 10px}

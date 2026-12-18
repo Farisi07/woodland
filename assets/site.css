@@ -32,7 +32,7 @@ header{background:var(--char);position:sticky;top:0;z-index:50;border-bottom:1px
 .burger i{height:2px;background:#fff;border-radius:2px}
 
 /* hero */
-.hero{position:relative;min-height:560px;color:#fff;display:flex;align-items:center;overflow:hidden;background:#1d1a17}
+.hero{position:relative;min-height:max(560px,calc(100vh - 84px));min-height:max(560px,calc(100svh - 84px));color:#fff;display:flex;align-items:center;overflow:hidden;background:#1d1a17}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
 .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,18,15,.92) 0%,rgba(22,18,15,.72) 38%,rgba(22,18,15,.1) 70%);z-index:1}
 .hero .wrap{position:relative;z-index:2;width:100%}
@@ -94,7 +94,7 @@ section.block{padding:64px 0}
 .fcard figure{aspect-ratio:4/5;overflow:hidden;background:#fff}
 .fcard img{width:100%;height:100%;object-fit:cover}
 .fcard figure.white img{object-fit:contain;padding:14px}
-.fcard h3{background:var(--walnut);color:#fff;font-size:19px;font-weight:600;padding:13px 16px;display:flex;justify-content:space-between;align-items:center}
+.fcard h3{flex:1;background:var(--walnut);color:#fff;font-size:19px;font-weight:600;padding:13px 16px;display:flex;justify-content:space-between;align-items:center}
 .fcard h3:after{content:"→";color:var(--gold);font-family:'DM Sans',sans-serif}
 .fcell{position:relative;min-height:320px;background:linear-gradient(160deg,#4a3326,#2f2019);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;border-left:1px solid rgba(255,255,255,.08);overflow:hidden}
 .fcell:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(100deg,rgba(255,255,255,.025) 0 2px,transparent 2px 9px)}
@@ -174,7 +174,7 @@ footer a:hover{color:var(--gold)}
   .brand small{font-size:7.5px}
   .nav .right{display:flex;align-items:center;gap:16px}
   .lang{padding:5px 9px;font-size:12px}
-  .hero{min-height:560px;align-items:flex-end;padding-bottom:40px}
+  .hero{min-height:max(480px,calc(100vh - 68px - 69px));min-height:max(480px,calc(100svh - 68px - 69px - env(safe-area-inset-bottom)));align-items:flex-end;padding-bottom:40px}
   .hero>img{object-position:62% 50%}
   .hero:before{background:linear-gradient(0deg,rgba(22,18,15,.95) 20%,rgba(22,18,15,.55) 60%,rgba(22,18,15,.25))}
   .hero h1{font-size:42px}
@@ -352,7 +352,7 @@ footer a:hover{color:var(--gold)}
 .gi img{width:100%;height:auto;transition:transform .4s}
 .gi button:hover img{transform:scale(1.03)}
 .gi figcaption{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;font-size:14px;font-weight:500}
-.gi .tag{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--wood);background:#f6ecdc;padding:3px 8px;border-radius:3px}
+.gi .tag{display:none}
 .gi.hide,.gempty.hide{display:none}
 .gempty{break-inside:avoid;border:2px dashed #d3c1a4;border-radius:8px;padding:40px 24px;text-align:center;color:var(--muted)}
 .gempty svg{width:40px;height:40px;color:var(--gold);margin:0 auto 10px}
