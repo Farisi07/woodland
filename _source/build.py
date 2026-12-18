@@ -11,7 +11,7 @@ import datetime, html, json, os, shutil, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import BIZ, UI, META, FAQ, L
 
-SITE_URL = ""          # e.g. "https://www.example.com" once the domain is confirmed
+SITE_URL = "https://farisi07.github.io/woodland"          # e.g. "https://www.example.com" once the domain is confirmed
 HERE = os.path.dirname(os.path.abspath(__file__))
 ASSET_SRC = os.path.join(HERE, "assets")
 OUT = os.path.abspath(next((a for a in sys.argv[1:] if not a.startswith("--")), os.path.join(HERE, "..", "woodland-site")))
