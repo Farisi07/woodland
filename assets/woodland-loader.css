@@ -1,0 +1,43 @@
+/* Woodland loader: log to planks. Photo artwork + animated cuts, sawdust, shine and progress in code. */
+#woodland-loader{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;overflow:hidden;
+  background:radial-gradient(ellipse 70% 55% at 50% 52%,#2d231a 0%,#1a1511 55%,#110d0a 100%);
+  color:#F3EBDD;transition:opacity .6s ease,visibility .6s ease}
+#woodland-loader.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
+html.wl-lock,html.wl-lock body{overflow:hidden}
+.wl-inner{width:min(94vw,900px);text-align:center}
+.wl-logo{display:block;width:min(250px,56vw);height:auto;margin:0 auto;opacity:0;animation:wl-up .7s ease .05s forwards}
+.wl-sub{margin:10px 0 0;font:500 13px/1.4 'DM Sans',Arial,sans-serif;letter-spacing:.38em;color:#efe4d2;opacity:0;animation:wl-up .7s ease .15s forwards}
+.wl-art{position:relative;width:100%;aspect-ratio:1240/380;margin:14px auto 0;
+  -webkit-mask-image:radial-gradient(ellipse 58% 62% at 50% 52%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 58% 62% at 50% 52%,#000 62%,transparent 100%)}
+.wl-timber{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  clip-path:inset(0 62% 0 0);opacity:0;animation:wl-in .45s ease .1s forwards,wl-cutwipe .9s cubic-bezier(.65,0,.25,1) .35s forwards}
+.wl-shine{position:absolute;left:44%;top:28%;width:42%;height:60%;overflow:hidden;pointer-events:none;mix-blend-mode:screen;opacity:0;animation:wl-in .4s ease 1.2s forwards}
+.wl-shine:after{content:"";position:absolute;top:0;bottom:0;width:30%;left:-35%;transform:skewX(-18deg);
+  background:linear-gradient(90deg,transparent,rgba(255,214,150,.38),transparent);animation:wl-shine 2.4s ease-in-out 1.3s infinite}
+.wl-fx{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.wl-cut{stroke-dasharray:1;stroke-dashoffset:1;opacity:0;animation:wl-cut 1.9s ease-in-out .3s infinite}
+.wl-dust{opacity:0;transform-box:fill-box;animation:wl-dust 2.2s ease-out infinite}
+.wl-tag{margin:18px 0 22px;font:400 clamp(13px,2.4vw,20px)/1.3 'Playfair Display',Georgia,serif;letter-spacing:.42em;color:#EAD7B5;padding-left:.42em;opacity:0;animation:wl-up .7s ease .4s forwards}
+.wl-bar{position:relative;width:min(560px,80vw);height:16px;margin:0 auto;border:1px solid rgba(189,146,85,.75);border-radius:16px;overflow:hidden;padding:3px}
+.wl-bar i{position:absolute;top:3px;bottom:3px;left:3px;width:36%;border-radius:10px;
+  background:linear-gradient(90deg,#9a7240,#BD9255 35%,#E7C88E 60%,#c9a061 85%,#9a7240);box-shadow:0 0 12px rgba(231,200,142,.35);
+  animation:wl-bar 1.7s ease-in-out infinite}
+.wl-loading{margin:20px 0 0;font:500 13px/1 'DM Sans',Arial,sans-serif;letter-spacing:.4em;color:#d9c3a0;padding-left:.4em}
+.wl-loading span{animation:wl-dot 1.2s infinite}.wl-loading span:nth-child(2){animation-delay:.2s}.wl-loading span:nth-child(3){animation-delay:.4s}
+.wl-est{display:flex;align-items:center;justify-content:center;gap:28px;margin:30px 0 0;font:400 15px/1 'Playfair Display',Georgia,serif;letter-spacing:.35em;color:#BD9255}
+.wl-est span{width:80px;height:1px;background:linear-gradient(90deg,transparent,#BD9255,transparent)}
+@keyframes wl-up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes wl-in{to{opacity:1}}
+@keyframes wl-cutwipe{to{clip-path:inset(0 0 0 0)}}
+@keyframes wl-shine{0%{left:-35%}65%,100%{left:120%}}
+@keyframes wl-cut{0%{stroke-dashoffset:1;opacity:0}12%{opacity:1}45%{stroke-dashoffset:0;opacity:1}75%{opacity:.85}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes wl-dust{0%{opacity:0;transform:translate(0,0)}12%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy))}}
+@keyframes wl-bar{0%{transform:translateX(-105%)}100%{transform:translateX(290%)}}
+@keyframes wl-dot{0%,100%{opacity:.2}50%{opacity:1}}
+@media (max-width:600px){.wl-inner{width:100vw}.wl-art{width:132%;margin-left:-16%;margin-top:26px}.wl-logo{width:62vw}.wl-tag{margin-top:26px}.wl-sub{font-size:10px;letter-spacing:.3em}.wl-tag{letter-spacing:.28em}.wl-est{gap:14px;font-size:13px}.wl-est span{width:40px}}
+@media (prefers-reduced-motion:reduce){
+  .wl-logo,.wl-sub,.wl-tag{animation:none;opacity:1}
+  .wl-timber{animation:none;opacity:1;clip-path:none}
+  .wl-shine,.wl-dust,.wl-cut{animation:none;opacity:0}
+  .wl-bar i{animation:none;left:32%}.wl-loading span{animation:none}
+}
