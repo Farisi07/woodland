@@ -455,7 +455,7 @@ def gallery(c):
   <div class="filters" role="group" aria-label="{p('Filter photos','ചിത്രങ്ങൾ തിരഞ്ഞെടുക്കുക')}">{btns}</div>
   <div class="gal" id="gal">{items}
   </div>
-  </div></section>
+</div></section>
 <dialog class="lightbox" id="lb"><button type="button" class="lb-x" aria-label="{p('Close','അടയ്ക്കുക')}">×</button><img alt=""><p></p></dialog>
 {faq_block(c)}
 {cta(c)}
