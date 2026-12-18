@@ -249,7 +249,7 @@ def home(c):
   <div class="wrap">
     <span class="badge">{p('EST. 1982 · ' + YEARS + ' YEARS OF TRUST', '1982 മുതൽ · ' + YEARS + ' വർഷത്തെ വിശ്വാസം')}</span>
     <h1 class="serif">{p('Built on Wood.<br>Rooted in <em>Trust.</em>','തടിയിൽ പണിതത്.<br>വിശ്വാസത്തിൽ <em>വേരൂന്നിയത്.</em>')}</h1>
-    <p>{p('Quality timber, custom timber cutting and solid wood furniture since 1982.','1982 മുതൽ ഗുണമേന്മയുള്ള തടി, കസ്റ്റം തടി കട്ടിംഗ്, മരം ഫർണിച്ചർ.')}</p>
+    <p>{p('Teak, anjili and mahogany timber, custom sawmill cutting and solid wood furniture in Chirayinkeezhu, Thiruvananthapuram, since 1982.','1982 മുതൽ ഗുണമേന്മയുള്ള തടി, കസ്റ്റം തടി കട്ടിംഗ്, മരം ഫർണിച്ചർ.')}</p>
     <div class="ctas"><a class="btn btn-gold" href="{c.href('timber')}">{c.t(UI['explore_timber'])} {ic('arrow')}</a></div>
     <div class="trust">
       <span>{ic('award')}{p('Trusted since 1982','1982 മുതൽ വിശ്വസ്തർ')}</span>
