@@ -26,6 +26,7 @@
 .split h2{font-size:38px;line-height:1.12;margin-bottom:16px}
 .split p{color:var(--muted);font-size:16px;margin-bottom:16px}
 .split .btn{margin-top:6px}
+.split>*{min-width:0}
 .intro{max-width:880px}
 .intro p{font-size:19px;line-height:1.7;color:var(--ink)}
 .uses{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
@@ -33,7 +34,7 @@
 .uses svg{width:20px;height:20px;color:var(--wood)}
 
 /* about */
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .facts div{background:#fff;border:1px solid var(--line);border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:6px}
 .facts strong{font-size:40px;color:var(--wood);line-height:1}
 .facts strong svg{width:38px;height:38px;color:var(--gold)}
@@ -199,7 +200,8 @@ footer h4{font-size:12px}
   .intro p{font-size:17px}
   .vgrid,.wgrid,.sgrid,.fgrid3{grid-template-columns:1fr}
   .facts strong{font-size:32px}
-  .steps.row4{grid-template-columns:1fr 1fr}
+  .steps.row4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps li{min-width:0;overflow-wrap:break-word}
   .cft-mini{flex-direction:column;align-items:flex-start;padding:26px}
   .frow,.frow.rev{grid-template-columns:1fr;gap:20px;padding:30px 0}
   .frow.rev figure{order:0}
@@ -213,7 +215,7 @@ footer h4{font-size:12px}
   .ccard{display:grid;grid-template-columns:40px 1fr;column-gap:12px;padding:16px 18px}
   .ccard svg{grid-row:span 3;margin:4px 0 0}
   .calc .row{grid-template-columns:1fr 1fr}
-  .arealist{grid-template-columns:1fr 1fr}
+  .arealist{grid-template-columns:1fr}
   .gal{columns:2 150px;column-gap:10px}.gi{margin-bottom:10px}
   .gi figcaption{font-size:12.5px;padding:9px 10px;flex-direction:column;align-items:flex-start}
 }
